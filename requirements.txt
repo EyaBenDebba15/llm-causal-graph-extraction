@@ -1,0 +1,9 @@
+networkx
+numpy
+openai
+pandas
+pdfplumber
+pytest
+pyvis
+rapidfuzz
+scipy
