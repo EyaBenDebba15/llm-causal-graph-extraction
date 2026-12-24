@@ -1,0 +1,4 @@
+source,target,sign
+insulation_level,heating_use,+
+heating_use,building_costs,-
+insulation_level,thermal_comfort,+

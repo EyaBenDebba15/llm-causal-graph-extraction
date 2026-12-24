@@ -1,0 +1,5 @@
+indicator,label,category,definition,trend
+insulation_level,niveau d'isolation,building,Performance thermique de l'enveloppe du bâtiment.,+
+heating_use,énergie de chauffage,energy,Énergie utilisée chaque année pour chauffer le bâtiment.,-
+building_costs,coûts du bâtiment,cost,Coûts d'exploitation annuels du bâtiment.,-
+thermal_comfort,confort thermique,satisfaction,Confort ressenti par les occupants.,+

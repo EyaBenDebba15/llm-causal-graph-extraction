@@ -1,0 +1,3 @@
+heating_use désigne l'énergie utilisée chaque année pour chauffer le bâtiment. heating_use augmente building_costs, car chaque kilowattheure consommé est facturé. Il est influencé par insulation_level : une meilleure isolation réduit heating_use pendant tout l'hiver.
+
+thermal_comfort mesure le confort ressenti par les occupants du bâtiment. insulation_level améliore thermal_comfort en limitant les courants d'air et les parois froides. Les occupants sont interrogés une fois par an au moyen d'un questionnaire court.
